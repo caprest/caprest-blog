@@ -1,0 +1,15 @@
+name = "collatz-height"
+defaultTargets = ["checkHeights"]
+
+[[lean_lib]]
+name = "Collatz"
+
+[[lean_lib]]
+name = "CollatzMarked"
+
+[[lean_lib]]
+name = "CollatzHeightCode"
+
+[[lean_exe]]
+name = "checkHeights"
+root = "HeightChecks"

@@ -107,7 +107,7 @@ theorem product_lt_one_iff (L n : Nat) (hn : 0 < n) :
   rw [← Rat.mul_lt_mul_right (Rat.natCast_pos.mpr (show 0 < (n + 1) / 2 by omega)),
     product_balance L n hn, Rat.one_mul, Rat.natCast_lt_natCast]
 
-private theorem short_reaches_one {n k : Nat} (hit : orbit k n = 1) :
+theorem short_reaches_one {n k : Nat} (hit : orbit k n = 1) :
     ∃ L, shortOrbit L n = 1 := by
   induction k generalizing n with
   | zero => exact ⟨0, hit⟩

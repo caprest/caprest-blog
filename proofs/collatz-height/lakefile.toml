@@ -1,5 +1,5 @@
 name = "collatz-height"
-defaultTargets = ["checkHeights"]
+defaultTargets = ["checkHeights", "CollatzCrossingCertificate"]
 
 [[lean_lib]]
 name = "Collatz"
@@ -9,6 +9,18 @@ name = "CollatzMarked"
 
 [[lean_lib]]
 name = "CollatzHeightCode"
+
+[[lean_lib]]
+name = "CollatzDescent"
+
+[[lean_lib]]
+name = "CollatzFirstCrossing"
+
+[[lean_lib]]
+name = "CollatzCrossingError"
+
+[[lean_lib]]
+name = "CollatzCrossingCertificate"
 
 [[lean_exe]]
 name = "checkHeights"
